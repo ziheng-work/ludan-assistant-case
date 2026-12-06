@@ -32,6 +32,9 @@
 | [3 校验未通过](screen-3-check.png) | 字段无法判断时要求人工选择；重复帖子不新建 |
 | [4 写入成功](screen-4-done.png) | 显示本单用时，继续录下一单 |
 
+- [▶ 在 Figma 中点击体验原型](https://www.figma.com/proto/TxFEcxdIGvGpekhHyJzl2h?node-id=1-133&starting-point-node-id=1-133)
+- [查看 Figma 设计稿](https://www.figma.com/design/TxFEcxdIGvGpekhHyJzl2h)
+
 SVG 源文件（`screen-*.svg`）可以直接拖进 Figma 编辑。
 
 ## 文档
