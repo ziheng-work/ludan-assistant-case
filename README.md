@@ -50,4 +50,4 @@ SVG 源文件（`screen-*.svg`）可以直接拖进 Figma 编辑。
 
 ## 关于我
 
-曾子恒 · 莫纳什大学数字媒体与传播专业 · 关注 AI 产品与 Agent 应用
+曾子恒 · 莫纳什大学数字媒体与传播专业 · 关注 AI 产品与 Agent 应用 · 另一个作品：[JD 匹配度分析器](https://ziheng-work.github.io/jd-match/)
