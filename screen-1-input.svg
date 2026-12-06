@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="760" viewBox="0 0 400 760"><rect width="400" height="760" fill="#F6F7F9"/>
+<rect x="0" y="0" width="400" height="60" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="59" width="400" height="1" rx="0" fill="#E4E6EB"/>
+<rect x="20" y="16" width="28" height="28" rx="8" fill="#2D4FD6"/>
+<path d="M27 24h14M27 30h10M27 36h7" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+<text x="58" y="36" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="16" font-weight="700" fill="#1F2329" text-anchor="start">录单助手</text>
+<text x="380" y="35" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="12" font-weight="400" fill="#646A73" text-anchor="end">今日已录 [N] 单</text>
+<rect x="20" y="80" width="360" height="228" rx="12" fill="#FFFFFF" stroke="#E4E6EB" stroke-width="1"/>
+<text x="40" y="112" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="14" font-weight="500" fill="#1F2329" text-anchor="start">帖子链接</text>
+<rect x="40" y="126" width="320" height="44" rx="8" fill="#FFFFFF" stroke="#C9CDD4" stroke-width="1"/>
+<text x="52" y="153" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="14" font-weight="400" fill="#8F959E" text-anchor="start">粘贴 Facebook 帖子链接</text>
+<text x="40" y="194" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="12" font-weight="400" fill="#646A73" text-anchor="start">也可以在表格中选中一行，直接点“一键录单”。</text>
+<rect x="40" y="214" width="320" height="44" rx="8" fill="#2D4FD6"/>
+<text x="200.0" y="241.0" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="15" font-weight="500" fill="#FFFFFF" text-anchor="middle">一键录单</text>
+<text x="40" y="286" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="12" font-weight="400" fill="#646A73" text-anchor="start">写入前都会先给你确认，不会直接落表。</text>
+<rect x="20" y="324" width="360" height="176" rx="12" fill="#FFFFFF" stroke="#E4E6EB" stroke-width="1"/>
+<text x="40" y="354" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="14" font-weight="500" fill="#1F2329" text-anchor="start">将自动填写</text>
+<rect x="40" y="370" width="156" height="32" rx="6" fill="#F2F3F5"/>
+<text x="50" y="391" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="13" font-weight="400" fill="#1F2329" text-anchor="start">渠道</text>
+<rect x="204" y="370" width="156" height="32" rx="6" fill="#F2F3F5"/>
+<text x="214" y="391" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="13" font-weight="400" fill="#1F2329" text-anchor="start">产品</text>
+<rect x="40" y="410" width="156" height="32" rx="6" fill="#F2F3F5"/>
+<text x="50" y="431" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="13" font-weight="400" fill="#1F2329" text-anchor="start">问题类型</text>
+<rect x="204" y="410" width="156" height="32" rx="6" fill="#F2F3F5"/>
+<text x="214" y="431" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="13" font-weight="400" fill="#1F2329" text-anchor="start">优先级</text>
+<rect x="40" y="450" width="156" height="32" rx="6" fill="#F2F3F5"/>
+<text x="50" y="471" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="13" font-weight="400" fill="#1F2329" text-anchor="start">问题摘要</text>
+<rect x="204" y="450" width="156" height="32" rx="6" fill="#F2F3F5"/>
+<text x="214" y="471" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="13" font-weight="400" fill="#1F2329" text-anchor="start">帖子链接</text>
+<rect x="20" y="516" width="360" height="112" rx="12" fill="#FFFFFF" stroke="#E4E6EB" stroke-width="1"/>
+<text x="40" y="546" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="14" font-weight="500" fill="#1F2329" text-anchor="start">最近录入</text>
+<text x="40" y="578" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="13" font-weight="400" fill="#1F2329" text-anchor="start">[帖子摘要 1]</text>
+<text x="360" y="578" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="13" font-weight="400" fill="#646A73" text-anchor="end">已写入</text>
+<text x="40" y="606" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="13" font-weight="400" fill="#1F2329" text-anchor="start">[帖子摘要 2]</text>
+<text x="360" y="606" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="13" font-weight="400" fill="#646A73" text-anchor="end">已写入</text>
+</svg>

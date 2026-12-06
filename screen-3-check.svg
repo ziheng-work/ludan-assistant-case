@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="760" viewBox="0 0 400 760"><rect width="400" height="760" fill="#F6F7F9"/>
+<rect x="0" y="0" width="400" height="60" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="59" width="400" height="1" rx="0" fill="#E4E6EB"/>
+<text x="20" y="36" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="16" font-weight="700" fill="#1F2329" text-anchor="start">还差一步</text>
+<rect x="20" y="80" width="360" height="84" rx="12" fill="#FFF4E5" stroke="#F5C27A" stroke-width="1"/>
+<path d="M42 104l-8 14h16z" stroke="#B25E00" stroke-width="2" fill="none" stroke-linejoin="round"/><path d="M42 109v4" stroke="#B25E00" stroke-width="2"/>
+<text x="64" y="110" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="14" font-weight="500" fill="#7A4100" text-anchor="start">“问题类型”无法判断</text>
+<text x="64" y="134" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="13" font-weight="400" fill="#7A4100" text-anchor="start">帖子里提到了多个问题，请选一个主问题，</text>
+<text x="64" y="152" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="13" font-weight="400" fill="#7A4100" text-anchor="start">其余会写进备注。</text>
+<rect x="20" y="180" width="360" height="92" rx="12" fill="#FFFFFF" stroke="#E4E6EB" stroke-width="1"/>
+<text x="40" y="206" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="12" font-weight="400" fill="#646A73" text-anchor="start">问题类型（必填）</text>
+<rect x="40" y="214" width="320" height="40" rx="8" fill="#FFFFFF" stroke="#D46B08" stroke-width="2"/>
+<text x="52" y="239.0" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="14" font-weight="400" fill="#1F2329" text-anchor="start">请选择</text>
+<path d="M336 232.0l4 4 4-4" stroke="#646A73" stroke-width="1.5" fill="none"/>
+<rect x="20" y="288" width="360" height="112" rx="12" fill="#FFFFFF" stroke="#E4E6EB" stroke-width="1"/>
+<circle cx="50" cy="318" r="9" stroke="#2D4FD6" stroke-width="2" fill="none"/><path d="M50 314v5M50 322v.5" stroke="#2D4FD6" stroke-width="2"/>
+<text x="72" y="323" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="14" font-weight="500" fill="#1F2329" text-anchor="start">另一种情况：这条帖子已录过</text>
+<text x="72" y="347" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="13" font-weight="400" fill="#646A73" text-anchor="start">同一链接不会重复建单，可直接打开已有记录。</text>
+<text x="72" y="380" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="13" font-weight="400" fill="#2D4FD6" text-anchor="start">打开已有记录</text>
+<rect x="0" y="683" width="400" height="77" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="683" width="400" height="1" rx="0" fill="#E4E6EB"/>
+<rect x="20" y="699" width="112" height="44" rx="8" fill="#FFFFFF" stroke="#C9CDD4" stroke-width="1"/>
+<text x="76.0" y="726.0" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="15" font-weight="500" fill="#1F2329" text-anchor="middle">返回修改</text>
+<rect x="144" y="699" width="236" height="44" rx="8" fill="#A9B8EE"/>
+<text x="262.0" y="726.0" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="15" font-weight="500" fill="#FFFFFF" text-anchor="middle">补全后可写入</text>
+</svg>

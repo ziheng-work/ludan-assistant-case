@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="760" viewBox="0 0 400 760"><rect width="400" height="760" fill="#F6F7F9"/>
+<rect x="0" y="0" width="400" height="60" rx="0" fill="#FFFFFF"/>
+<rect x="0" y="59" width="400" height="1" rx="0" fill="#E4E6EB"/>
+<rect x="20" y="16" width="28" height="28" rx="8" fill="#2D4FD6"/>
+<path d="M27 24h14M27 30h10M27 36h7" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+<text x="58" y="36" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="16" font-weight="700" fill="#1F2329" text-anchor="start">录单助手</text>
+<rect x="20" y="80" width="360" height="172" rx="12" fill="#FFFFFF" stroke="#E4E6EB" stroke-width="1"/>
+<circle cx="200" cy="132" r="24" fill="#E6F4EA"/><path d="M189 132l7 7 13-14" stroke="#1E7B34" stroke-width="2.5" fill="none"/>
+<text x="200" y="192" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="17" font-weight="700" fill="#1F2329" text-anchor="middle">已写入多维表格</text>
+<text x="157" y="220" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="13" font-weight="400" fill="#646A73" text-anchor="start">本单用时 10 秒</text>
+<rect x="20" y="268" width="360" height="200" rx="12" fill="#FFFFFF" stroke="#E4E6EB" stroke-width="1"/>
+<text x="40" y="304" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="13" font-weight="400" fill="#646A73" text-anchor="start">渠道</text>
+<text x="360" y="304" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="13" font-weight="400" fill="#1F2329" text-anchor="end">Facebook 群组</text>
+<text x="40" y="340" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="13" font-weight="400" fill="#646A73" text-anchor="start">产品</text>
+<text x="360" y="340" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="13" font-weight="400" fill="#1F2329" text-anchor="end">[产品型号]</text>
+<text x="40" y="376" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="13" font-weight="400" fill="#646A73" text-anchor="start">问题类型</text>
+<text x="360" y="376" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="13" font-weight="400" fill="#1F2329" text-anchor="end">使用咨询</text>
+<text x="40" y="412" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="13" font-weight="400" fill="#646A73" text-anchor="start">优先级</text>
+<text x="360" y="412" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="13" font-weight="400" fill="#1F2329" text-anchor="end">P1</text>
+<text x="40" y="448" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="13" font-weight="400" fill="#646A73" text-anchor="start">状态</text>
+<text x="360" y="448" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="13" font-weight="400" fill="#1F2329" text-anchor="end">待首回</text>
+<rect x="20" y="484" width="360" height="44" rx="8" fill="#2D4FD6"/>
+<text x="200.0" y="511.0" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="15" font-weight="500" fill="#FFFFFF" text-anchor="middle">录下一单</text>
+<rect x="20" y="540" width="360" height="44" rx="8" fill="#FFFFFF" stroke="#C9CDD4" stroke-width="1"/>
+<text x="200.0" y="567.0" font-family="PingFang SC, Noto Sans SC, Inter, sans-serif" font-size="15" font-weight="500" fill="#1F2329" text-anchor="middle">在表格中查看</text>
+</svg>
